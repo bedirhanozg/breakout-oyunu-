@@ -1,6 +1,6 @@
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+![HTML5]
+![CSS3]
+![JavaScript]
 
 # 🎮 Breakout – Kanka Oyunu
 
