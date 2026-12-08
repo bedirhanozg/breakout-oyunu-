@@ -1,6 +1,4 @@
-![HTML5]
-![CSS3]
-![JavaScript]
+
 
 # 🎮 Breakout – Kanka Oyunu
 
