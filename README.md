@@ -20,6 +20,7 @@ HTML5, CSS3 ve JavaScript kullanılarak geliştirilmiş, klasik Breakout (Tuğla
 - HTML5
 - CSS3
 - JavaScript
+<img width="1251" height="836" alt="Screenshot_59" src="https://github.com/user-attachments/assets/65ceb951-17e1-4c8c-8d90-5a9da60b9c93" />
 
 ## 🔧 Teknik Detaylar
 
