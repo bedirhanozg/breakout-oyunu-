@@ -1,6 +1,6 @@
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+![HTML5] (https://shields.io)
+![CSS3] (https://shields.io)
+![JavaScript] (https://shields.io)
 # 🎮 Breakout – Kanka Oyunu
 
 HTML5, CSS3 ve JavaScript kullanılarak geliştirilmiş, klasik Breakout (Tuğla Kırma) mantığına dayanan eğlenceli bir arcade oyunudur. Oyuncu, hareket eden topu platform yardımıyla kontrol ederek renkli tuğlaları kırmaya ve en yüksek skora ulaşmaya çalışır.
